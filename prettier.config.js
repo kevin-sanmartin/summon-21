@@ -3,7 +3,7 @@ module.exports = {
 	useTabs: true,
 	singleQuote: false,
 	trailingComma: "all",
-	printWidth: 180,
+	printWidth: 120,
 	semi: true,
 	bracketSameLine: true,
 };
